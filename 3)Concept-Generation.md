@@ -23,6 +23,9 @@ Concept Generation for prototype
 
 ### Morphological chart
 
+![image](https://github.com/user-attachments/assets/aef88ad4-96d0-46e0-9216-b57abfe53001)
+
+
 
 ### Function Tree
 ![image](https://github.com/user-attachments/assets/da737f93-5d5e-49b2-a4f6-80616c8d4d23)
