@@ -8,19 +8,15 @@ The table below lists all the identified functions involved in the system:
 
 | Sl.No | Function                             |
 |-------|--------------------------------------|
-| 1     | Sense the bottle                     |
-| 2     | Hold the bottle                      |
-| 3     | Move bottle to capping section       |
-| 4     | Stop the bottle                      |
-| 5     | Check cap availability               |
-| 6     | Store caps                           |
-| 7     | Orient caps in cap sorter            |
-| 8     | Place cap on bottle mouth            |
-| 9     | Cap the bottle                       |
-| 10    | Sense capped bottle                  |
-| 11    | Move bottle to withdrawal section    |
-| 12    | Release the bottle                   |
-| 13    | Indicate process completion          |
+| 1     | object detection                    |
+| 2     | stable walking motion                      |
+| 3     | terrian navigation       |
+| 4     | controlled leg movement                      |
+| 5     | pause and resume function              |
+| 6     | move to target location                       |
+| 7     | wirless wifi control           |
+| 8     | turning and rotating           |
+| 9     | walking on various terrians                     |
 
 ---
 
