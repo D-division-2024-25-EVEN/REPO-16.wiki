@@ -4,6 +4,13 @@ function clustering
 
 
 
+
+<h2>2.4 Sub Systems Identified</h2>
+  <ol>
+    <li>MECHANICAL SYSTEM </li>
+    <li>MOVEMENT MODE</li>
+    <li>INTERFACE AND FEEDBACK SUBSYSTEM</li>
+
 morphological chart 
 
 ![image](https://github.com/user-attachments/assets/3cd78a4b-250f-4d96-8037-b686ca26d7e7)
