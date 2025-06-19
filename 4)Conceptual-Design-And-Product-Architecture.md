@@ -21,3 +21,4 @@ The table below lists all the identified functions involved in the system:
 ---
 
 ## 2.2 Function Tree
+![image](https://github.com/user-attachments/assets/b7673db8-938b-4aa4-9205-33082cad664e)
