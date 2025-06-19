@@ -25,8 +25,22 @@
 ![image](https://github.com/user-attachments/assets/70b2006f-92da-495e-8545-f6f01f28126c)
 ![image](https://github.com/user-attachments/assets/3a541f8b-2488-49a5-9f8c-f68f162528df)
 
+### Assembly of leg part
 
+![image](https://github.com/user-attachments/assets/0c802cb6-1a64-4a93-9a47-938cad8f7eb2)
 
+### Assembly of prototype
 
+![image](https://github.com/user-attachments/assets/621e4963-1d8f-4ea0-bd81-ed3ec20f830d)
 
+# Circuit Diagram
+
+![image](https://github.com/user-attachments/assets/8b1479ca-343d-4e76-b5ea-4465402dc8be)
+
+# FLowchart
+
+![image](https://github.com/user-attachments/assets/6392aaf7-f93e-4d9f-a676-c81115f20d4e)
+![image](https://github.com/user-attachments/assets/fa193ca6-21a0-49b8-bd83-bd63eb08dcc1)
+
+# BOM
 
