@@ -26,7 +26,7 @@ safety factor=t*1.5
           =3.942
           =4(appr).
 
-from the motor sizing char we hv taken 30rpm(dc motor).
+from the motor sizing chart we have taken 30rpm(dc motor).
 
 ### Motor Selection And Adaptor
 |Actuators|Quantity|RPM |Current(mA)|Adaptor(V,A)|
