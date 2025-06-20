@@ -1,44 +1,19 @@
 Concept Generation for prototype
-|sl.No|Functions from User Perspective|Function from Designer perspective|
-|-----|-------------------------------|----------------------------------|
-|1|To get medicine on time to time|Storing of medicine|
-|2|Customizable indication|Picking medicine from the box|
-|3||Sensing the colour|
-|4||Alarming Sound|
-|5||Should sense the absence of medicine in the box|
-|6||Digital display(time)|
-|7||Number of times medicine picked per day|
-|8||Through sensor|
-|9||Grip to handle the medicine|
+![WhatsApp Image 2025-06-20 at 12 33 13_887494c1](https://github.com/user-attachments/assets/f6103c6c-0d74-4ba5-9d75-5ee9ea729f12)
 
 ### Concept Design
-|sl.No|Subfunctions|Concept 1|Concept 2|Concept 3|Concept 4|
-|-----|------------|---------|----------|---------|---------|
-|1|Sensing colours|photodiodes|Spectrometer|RGB sensor|CMOS Sensor|
-|2|Time Indicator|Speaker|Buzzer|Siren|LED indicator|
-|3|Medicine Holder|Edge Clamping|Robotic arm|Robotic Clamp|Gripper belt|
-|4|Bot Movement|Linear Motion|Rotatory Motion|Cartesian Motion|Sliding Motion|
-|5|Time Display|7-segment display|LCD display|DS3231|LCD Display|
-|6|Communication Interface|Bluetooth Module|ESP32(Built-in WIFI)|Zigbee CC2500|Bluetooth Module|
+![WhatsApp Image 2025-06-20 at 12 44 49_64135acb](https://github.com/user-attachments/assets/436bf852-a097-4fd6-84b5-fca5babeaae0)
 
-### Morphological chart
-
-![image](https://github.com/user-attachments/assets/aef88ad4-96d0-46e0-9216-b57abfe53001)
-
-
-
-### Function Tree
-![image](https://github.com/user-attachments/assets/da737f93-5d5e-49b2-a4f6-80616c8d4d23)
 
 ### Design 1
+![WhatsApp Image 2025-06-20 at 12 48 51_316e39ae](https://github.com/user-attachments/assets/527d7c5a-53b6-422d-b59c-a93a34b92be9)
 
-![image](https://github.com/user-attachments/assets/215f75fd-6341-451c-8116-1b6e2c0ef628)
 
 ### Design 2
-![image](https://github.com/user-attachments/assets/538a01f7-e76e-4e14-a79b-77a68650ea79)
+![WhatsApp Image 2025-06-20 at 12 47 23_7659914b](https://github.com/user-attachments/assets/061693a1-5fab-47bd-84e3-10969469d12a)
 
 ### Design 3
-![image](https://github.com/user-attachments/assets/f54468fc-579e-4104-b334-a7a57c54931b)
+![WhatsApp Image 2025-06-20 at 12 48 49_8eb4d028](https://github.com/user-attachments/assets/881125cd-b257-427e-8c14-aba3be800c87)
 
 ### Design 4
-![image](https://github.com/user-attachments/assets/094f208b-ce9a-4f89-9ef4-082f6eab9c72)
+![WhatsApp Image 2025-06-20 at 12 47 27_d5f80121](https://github.com/user-attachments/assets/87056fc7-4535-4e3b-93d6-0270402faa19)
