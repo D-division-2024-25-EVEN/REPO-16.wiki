@@ -1,5 +1,25 @@
 # 2-D sketch
 
+###  GEAR
+
+![image](https://github.com/user-attachments/assets/1bb1f84c-cd73-48bc-b8e1-a57ea4dff78f)
+
+### BODY PART-01
+
+![image](https://github.com/user-attachments/assets/276ca4c5-096b-4c6e-8f08-6b3fb838045b)
+
+### BODY PART-02
+
+![image](https://github.com/user-attachments/assets/7477483d-a6dc-467c-87be-7f531d2c98de)
+
+### WALKING BOT LEG PARTS:
+
+![image](https://github.com/user-attachments/assets/d9f846c6-e187-4f6d-995a-31ee548d37cc)        ![image](https://github.com/user-attachments/assets/93b095e8-71b7-44b3-b24f-6ae68626505d)
+![image](https://github.com/user-attachments/assets/bb5b2dd6-92fb-4a64-b4b5-6a76977ffbb4)         ![image](https://github.com/user-attachments/assets/17f8fee1-eb98-4751-a596-b0e49149cd69)
+![image](https://github.com/user-attachments/assets/231d6592-e2f9-405f-ac71-03a7abf570da)
+![image](https://github.com/user-attachments/assets/6a09a560-8aa4-455d-be8d-99709e48b88d)
+![image](https://github.com/user-attachments/assets/e6e18596-df50-4c02-8ae5-1a6c7a69a6c4)
+![image](https://github.com/user-attachments/assets/bf9a830d-c249-4a34-8bee-9247f6751f06)
 
 
 
